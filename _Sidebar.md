@@ -1,1 +1,1 @@
-![Screenshot of Event Recorder extension](https://drive.google.com/file/d/18HV3wGPes-FQQevCcDTlW_VYlzCfqfMX/view?usp=drive_link)
+![Screenshot of Event Recorder extension](https://github.com/ENDPrasad/Event-Recorder-Extension/blob/master/ExtensionScreenshots/EventRecorderScreen.png)
