@@ -1,1 +1,1 @@
-![Screenshot of Event Recorder extension](https://photos.app.goo.gl/3JAUYi4tEzDdzaKQA)
+![Screenshot of Event Recorder extension](https://photos.google.com/album/AF1QipO56b4B9a9r02b0Q36JyLRmw6heNn2EmZgfmS6Q/photo/AF1QipNueovcnegFKzM7p-SNagoOL0BGi7ggO-MyNFYe)
