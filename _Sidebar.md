@@ -1,0 +1,1 @@
+![Screenshot of Event Recorder extension](https://photos.app.goo.gl/3JAUYi4tEzDdzaKQA)
